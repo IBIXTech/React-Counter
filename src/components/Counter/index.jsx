@@ -19,7 +19,7 @@ const Counter = () => {
   return (
     <div className="main-container">
       <div className="counter-card">
-        <h1>Counter application</h1>
+        <h1>React Counter application</h1>
         <p className="count">{count}</p>
 
         <button className="button dec" onClick={handleDecrease}>
